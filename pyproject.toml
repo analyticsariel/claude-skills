@@ -1,0 +1,21 @@
+[project]
+name = "scrapeak"
+version = "0.1.0"
+description = "Python client for the Scrapeak Zillow scraping API"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.28",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "pytest",
+    "python-dotenv",
+]
+notebook = [
+    "jupyter",
+    "matplotlib",
+]
+
